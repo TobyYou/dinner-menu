@@ -1,0 +1,249 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>今晚菜单</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous">
+<link href="https://fonts.googleapis.com/css2?family=ZCOOL+KuaiLe&amp;family=Caveat:wght@500;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0}
+a{color:#8A4E25}a:hover{color:#4A2F1E}
+</style>
+<style>
+html,body{margin:0;padding:0;background:#F5EDE0;}
+body{display:flex;justify-content:center;padding:8px 0;min-height:100vh;box-sizing:border-box;}
+#card{margin:0 auto;flex:none;}
+</style>
+</head>
+<body>
+<div id="card" style="position: relative; isolation: isolate; width: 640px; height: 1120px; box-sizing: border-box; padding: 44px 44px 0; overflow: hidden; background: #F5EDE0; color: #4A2F1E; font-family: 'ZCOOL KuaiLe', 'Hannotate SC', 'Kaiti SC', cursive">
+
+<svg width="0" height="0" aria-hidden="true" style="position: absolute">
+<defs>
+<filter id="oil" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="warp"></feTurbulence>
+<feDisplacementMap in="SourceGraphic" in2="warp" scale="5" xChannelSelector="R" yChannelSelector="G" result="wob"></feDisplacementMap>
+<feTurbulence type="fractalNoise" baseFrequency="0.05 0.3" numOctaves="3" seed="11" result="grain"></feTurbulence>
+<feDiffuseLighting in="grain" surfaceScale="2.4" lighting-color="#ffffff" result="lit"><feDistantLight azimuth="235" elevation="50"></feDistantLight></feDiffuseLighting>
+<feComponentTransfer in="lit" result="lit2"><feFuncR type="linear" slope="0.85" intercept="0.36"></feFuncR><feFuncG type="linear" slope="0.85" intercept="0.36"></feFuncG><feFuncB type="linear" slope="0.85" intercept="0.36"></feFuncB></feComponentTransfer>
+<feComposite in="lit2" in2="wob" operator="in" result="tex"></feComposite>
+<feBlend in="tex" in2="wob" mode="multiply"></feBlend>
+</filter>
+<filter id="oilSoft" x="-10%" y="-10%" width="120%" height="120%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="warp"></feTurbulence>
+<feDisplacementMap in="SourceGraphic" in2="warp" scale="5" xChannelSelector="R" yChannelSelector="G" result="wob"></feDisplacementMap>
+<feTurbulence type="fractalNoise" baseFrequency="0.025 0.09" numOctaves="2" seed="11" result="grain"></feTurbulence>
+<feDiffuseLighting in="grain" surfaceScale="1.2" lighting-color="#ffffff" result="lit"><feDistantLight azimuth="235" elevation="55"></feDistantLight></feDiffuseLighting>
+<feComponentTransfer in="lit" result="lit2"><feFuncR type="linear" slope="0.55" intercept="0.6"></feFuncR><feFuncG type="linear" slope="0.55" intercept="0.6"></feFuncG><feFuncB type="linear" slope="0.55" intercept="0.6"></feFuncB></feComponentTransfer>
+<feComposite in="lit2" in2="wob" operator="in" result="tex"></feComposite>
+<feBlend in="tex" in2="wob" mode="multiply"></feBlend>
+</filter>
+<filter id="paper" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+<feTurbulence type="fractalNoise" baseFrequency="0.012 0.02" numOctaves="2" seed="7" result="m"></feTurbulence>
+<feColorMatrix in="m" type="matrix" values="0 0 0 0 0.86 0 0 0 0 0.72 0 0 0 0 0.52 0 0 0 0.28 -0.12" result="mottle"></feColorMatrix>
+<feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="3" seed="2" result="g"></feTurbulence>
+<feColorMatrix in="g" type="matrix" values="0 0 0 0 0.36 0 0 0 0 0.24 0 0 0 0 0.13 0 0 0 0.36 -0.12" result="grain"></feColorMatrix>
+<feMerge><feMergeNode in="mottle"></feMergeNode><feMergeNode in="grain"></feMergeNode></feMerge>
+</filter>
+</defs>
+</svg>
+
+<svg width="640" height="1120" aria-hidden="true" style="position: absolute; left: 0; top: 0; z-index: -1; pointer-events: none"><rect width="640" height="1120" fill="#F5EDE0" filter="url(#paper)"></rect></svg>
+
+<div style="display: flex; gap: 8px; align-items: center">
+<div style="flex: 1; min-width: 0">
+<div style="font-family: 'Caveat', 'Chalkboard SE', 'ZCOOL KuaiLe', cursive; font-size: 24px; line-height: 1.2; font-weight: 500; color: #8A4E25">12.17 · 星期四</div>
+<div style="position: relative; margin-top: 2px">
+<svg width="300" height="24" viewBox="0 0 300 24" aria-hidden="true" style="position: absolute; left: -4px; bottom: 4px; z-index: -1"><g filter="url(#oil)"><path d="M6 14 C 80 6 200 18 292 9" stroke="#F3C35B" stroke-width="12" stroke-linecap="round" fill="none"></path></g></svg>
+<h1 style="margin: 0; font-size: 76px; line-height: 1.15; font-weight: 400; letter-spacing: 0.04em; color: #4A2F1E">今晚菜单</h1>
+</div>
+<div style="font-family: 'Caveat', 'Chalkboard SE', 'Bradley Hand', cursive; font-size: 34px; line-height: 1.1; font-weight: 700; color: #B85A22">Dinner Menu</div>
+<div style="position: relative; display: inline-block; margin-top: 16px; padding: 8px 18px; background: #FFFDF7; border: 2px solid #4A2F1E; border-radius: 20px; font-size: 20px; line-height: 1.4; transform: rotate(-2deg)">嘎～今晚我掌勺！<span aria-hidden="true" style="position: absolute; right: -9px; top: 50%; width: 14px; height: 14px; margin-top: -8px; background: #FFFDF7; border-top: 2px solid #4A2F1E; border-right: 2px solid #4A2F1E; transform: rotate(45deg)"></span></div>
+</div>
+
+<svg width="210" height="290" viewBox="0 -30 200 276" role="img" aria-label="戴着厨师帽、拿着木勺的大白鹅" style="flex: none">
+<g filter="url(#oilSoft)">
+<circle cx="102" cy="118" r="94" fill="#F6D693" opacity="0.6"></circle>
+<path d="M0 -7 C 1 -2 2 -1 7 0 C 2 1 1 2 0 7 C -1 2 -2 1 -7 0 C -2 -1 -1 -2 0 -7 Z" transform="translate(18 6)" fill="#E5A23A"></path>
+<path d="M0 -7 C 1 -2 2 -1 7 0 C 2 1 1 2 0 7 C -1 2 -2 1 -7 0 C -2 -1 -1 -2 0 -7 Z" transform="translate(186 186) scale(0.7)" fill="#E5A23A"></path>
+<ellipse cx="100" cy="237" rx="66" ry="8" fill="#4A2F1E" opacity="0.14"></ellipse>
+<path d="M72 212 C 68 224 58 230 50 233 C 62 237 80 237 88 232 C 86 226 84 218 84 212 Z" fill="#E8862F" stroke="#4A2F1E" stroke-width="2.4" stroke-linejoin="round"></path>
+<path d="M62 234 L 72 226 M76 235 L 80 226" stroke="#B85A22" stroke-width="1.6" stroke-linecap="round" fill="none"></path>
+<path d="M128 212 C 132 224 142 230 150 233 C 138 237 120 237 112 232 C 114 226 116 218 116 212 Z" fill="#E8862F" stroke="#4A2F1E" stroke-width="2.4" stroke-linejoin="round"></path>
+<path d="M138 234 L 128 226 M124 235 L 120 226" stroke="#B85A22" stroke-width="1.6" stroke-linecap="round" fill="none"></path>
+<path d="M108 22 C 128 22 140 36 140 54 C 140 66 137 74 134 82 C 162 96 184 126 182 164 C 180 206 144 224 100 224 C 56 224 20 206 20 164 C 20 128 46 104 76 90 C 80 82 80 74 80 60 C 80 36 92 22 108 22 Z" fill="#FBF8F1" stroke="#4A2F1E" stroke-width="2.6" stroke-linejoin="round"></path>
+<path d="M28 174 C 36 204 68 218 100 218 C 132 218 164 204 174 176 C 156 198 124 208 98 206 C 70 204 44 194 28 174 Z" fill="#E8E0D3"></path>
+<path d="M150 108 C 170 122 180 144 178 164 C 170 144 160 128 142 116 Z" fill="#DCE4E8"></path>
+<path d="M86 40 C 84 52 84 64 88 76" stroke="#DCE4E8" stroke-width="5" stroke-linecap="round" fill="none"></path>
+<path d="M56 122 C 64 110 78 102 92 100" stroke="#FFFFFF" stroke-width="7" stroke-linecap="round" fill="none"></path>
+<path d="M98 30 C 108 27 120 30 127 38" stroke="#FFFFFF" stroke-width="5" stroke-linecap="round" fill="none"></path>
+<path d="M38 128 C 22 144 24 172 42 184 C 50 170 52 146 46 130 Z" fill="#EFE9DE" stroke="#4A2F1E" stroke-width="2.2" stroke-linejoin="round"></path>
+<path d="M154 172 L 172 106" stroke="#4A2F1E" stroke-width="8" stroke-linecap="round"></path>
+<path d="M154 172 L 172 106" stroke="#C98A4E" stroke-width="4.5" stroke-linecap="round"></path>
+<ellipse cx="175" cy="94" rx="10" ry="14" transform="rotate(22 175 94)" fill="#C98A4E" stroke="#4A2F1E" stroke-width="2.4"></ellipse>
+<ellipse cx="175" cy="93" rx="5" ry="8" transform="rotate(22 175 93)" fill="#A8693A"></ellipse>
+<path d="M162 128 C 178 144 176 172 158 184 C 150 170 148 146 154 130 Z" fill="#EFE9DE" stroke="#4A2F1E" stroke-width="2.2" stroke-linejoin="round"></path>
+<ellipse cx="117" cy="62" rx="9" ry="5.5" fill="#F4A6A0" opacity="0.8"></ellipse>
+<circle cx="123" cy="46" r="4.3" fill="#2E1E14"></circle>
+<circle cx="124.4" cy="44.6" r="1.4" fill="#FFFFFF"></circle>
+<path d="M135 46 C 148 41 164 46 168 56 C 170 64 162 69 151 67 C 143 66 137 62 134 58 Z" fill="#EE8A32" stroke="#4A2F1E" stroke-width="2.4" stroke-linejoin="round"></path>
+<path d="M137 58 C 147 61 158 61 166 58" stroke="#B85A22" stroke-width="1.6" fill="none" stroke-linecap="round"></path>
+<path d="M151 50 L 154 51" stroke="#4A2F1E" stroke-width="2" stroke-linecap="round"></path>
+<g transform="rotate(8 109 15)">
+<path d="M94 12 C 80 10 80 -10 94 -10 C 96 -24 116 -26 120 -14 C 134 -18 140 -2 126 10 Z" fill="#FFFFFF" stroke="#4A2F1E" stroke-width="2.4" stroke-linejoin="round"></path>
+<rect x="92" y="8" width="34" height="15" rx="4" fill="#FFFFFF" stroke="#4A2F1E" stroke-width="2.4"></rect>
+<path d="M100 -6 C 104 -12 110 -14 114 -10" stroke="#E8E0D3" stroke-width="3" fill="none" stroke-linecap="round"></path>
+</g>
+</g>
+</svg>
+</div>
+
+<div style="margin-top: 6px; display: flex; flex-direction: column">
+
+<div style="display: flex; gap: 18px; align-items: center; padding: 12px 0">
+<svg width="120" height="96" viewBox="0 0 120 96" role="img" aria-label="一碗咖喱牛腩" style="flex: none">
+<g filter="url(#oil)">
+<path d="M42 26 C 36 18 48 13 42 4" stroke="#B89A7E" stroke-width="2.6" fill="none" stroke-linecap="round"></path>
+<path d="M60 24 C 54 16 66 11 60 2" stroke="#B89A7E" stroke-width="2.6" fill="none" stroke-linecap="round"></path>
+<path d="M78 26 C 72 18 84 13 78 4" stroke="#B89A7E" stroke-width="2.6" fill="none" stroke-linecap="round"></path>
+<path d="M46 86 L 48 93 H 72 L 74 86 Z" fill="#4F7290" stroke="#4A2F1E" stroke-width="2.2" stroke-linejoin="round"></path>
+<path d="M8 44 H112 C 110 70 90 88 60 88 C 30 88 10 70 8 44 Z" fill="#5E86A6" stroke="#4A2F1E" stroke-width="2.4" stroke-linejoin="round"></path>
+<path d="M22 54 C 26 64 34 72 44 76" stroke="#86A9C4" stroke-width="4" fill="none" stroke-linecap="round"></path>
+<path d="M20 64 C 42 74 78 74 100 64" stroke="#F5EDE0" stroke-width="3" fill="none" stroke-dasharray="1 8" stroke-linecap="round"></path>
+<ellipse cx="60" cy="44" rx="52" ry="12" fill="#E5A23A" stroke="#4A2F1E" stroke-width="2.4"></ellipse>
+<path d="M20 44 C 30 39 44 37 54 37" stroke="#F7C977" stroke-width="3" fill="none" stroke-linecap="round"></path>
+<path d="M28 42 C 30 36 42 35 45 41 C 46 47 34 50 28 46 Z" fill="#7A3F22"></path>
+<path d="M52 46 C 54 40 66 40 68 46 C 68 51 56 52 52 49 Z" fill="#6A3519"></path>
+<path d="M80 40 C 83 35 94 36 95 42 C 94 47 84 48 80 45 Z" fill="#7A3F22"></path>
+<path d="M62 35 L 73 33 L 71 41 L 61 41 Z" fill="#E8692A"></path>
+<rect x="38" y="46" width="10" height="7" rx="2.5" fill="#F3D48C"></rect>
+<rect x="82" y="44" width="10" height="7" rx="2.5" fill="#F3D48C"></rect>
+</g>
+</svg>
+<div style="flex: 1; min-width: 0">
+<div style="display: inline-block; padding: 3px 12px; border: 1.5px solid #4A2F1E; border-radius: 999px; background: #F3C35B; font-size: 15px; line-height: 1.4; transform: rotate(-2deg)">主菜</div>
+<div style="margin-top: 6px; font-size: 40px; line-height: 1.2">咖喱牛腩</div>
+<div style="font-family: 'Caveat', 'Chalkboard SE', 'Bradley Hand', cursive; font-size: 24px; line-height: 1.15; font-weight: 500; color: #8A4E25">Curry Beef Brisket</div>
+<div style="margin-top: 4px; font-size: 16px; line-height: 1.5; color: #6B4A35">小火慢炖，牛腩软烂入味</div>
+</div>
+</div>
+
+<svg width="552" height="12" viewBox="0 0 552 12" aria-hidden="true" style="display: block"><path d="M2 6 C 60 1 120 11 184 6 S 300 1 368 6 S 490 11 550 5" fill="none" stroke="#C9A77F" stroke-width="2.4" stroke-dasharray="1 9" stroke-linecap="round"></path></svg>
+
+<div style="display: flex; gap: 18px; align-items: center; padding: 12px 0">
+<svg width="120" height="96" viewBox="0 0 120 96" role="img" aria-label="一碗米饭和一块蒸红薯" style="flex: none">
+<g filter="url(#oil)">
+<path d="M34 18 C 28 11 40 7 34 0" stroke="#B89A7E" stroke-width="2.6" fill="none" stroke-linecap="round"></path>
+<path d="M50 18 C 44 11 56 7 50 0" stroke="#B89A7E" stroke-width="2.6" fill="none" stroke-linecap="round"></path>
+<path d="M32 86 L 33 92 H 53 L 54 86 Z" fill="#D7B088" stroke="#4A2F1E" stroke-width="2.2" stroke-linejoin="round"></path>
+<path d="M6 50 H80 C 78 72 62 86 43 86 C 24 86 8 72 6 50 Z" fill="#E9C9A0" stroke="#4A2F1E" stroke-width="2.4" stroke-linejoin="round"></path>
+<path d="M16 64 C 32 72 54 72 70 64" stroke="#C4784A" stroke-width="2.5" fill="none" stroke-dasharray="6 6" stroke-linecap="round"></path>
+<path d="M10 50 C 10 26 76 26 76 50 Z" fill="#FFFDF6" stroke="#4A2F1E" stroke-width="2.4" stroke-linejoin="round"></path>
+<ellipse cx="30" cy="42" rx="2.4" ry="1.3" transform="rotate(-20 30 42)" fill="#E2D6BF"></ellipse>
+<ellipse cx="44" cy="35" rx="2.4" ry="1.3" transform="rotate(15 44 35)" fill="#E2D6BF"></ellipse>
+<ellipse cx="57" cy="42" rx="2.4" ry="1.3" transform="rotate(-35 57 42)" fill="#E2D6BF"></ellipse>
+<ellipse cx="40" cy="46" rx="2.4" ry="1.3" transform="rotate(30 40 46)" fill="#E2D6BF"></ellipse>
+<ellipse cx="64" cy="47" rx="2.4" ry="1.3" transform="rotate(10 64 47)" fill="#E2D6BF"></ellipse>
+<path d="M66 80 C 70 62 96 52 112 60 C 118 66 114 80 98 86 C 84 90 68 88 66 80 Z" fill="#A8485C" stroke="#4A2F1E" stroke-width="2.4" stroke-linejoin="round"></path>
+<path d="M74 77 C 80 68 90 62 98 61" stroke="#C8687A" stroke-width="3" fill="none" stroke-linecap="round"></path>
+<ellipse cx="106" cy="67" rx="8" ry="11" transform="rotate(-30 106 67)" fill="#F2A23C" stroke="#4A2F1E" stroke-width="2"></ellipse>
+<ellipse cx="105" cy="66" rx="3" ry="5" transform="rotate(-30 105 66)" fill="#F7C46A"></ellipse>
+</g>
+</svg>
+<div style="flex: 1; min-width: 0">
+<div style="display: inline-block; padding: 3px 12px; border: 1.5px solid #4A2F1E; border-radius: 999px; background: #F6CDA8; font-size: 15px; line-height: 1.4; transform: rotate(-2deg)">主食</div>
+<div style="margin-top: 6px; font-size: 34px; line-height: 1.2">米饭 + 蒸红薯</div>
+<div style="font-family: 'Caveat', 'Chalkboard SE', 'Bradley Hand', cursive; font-size: 24px; line-height: 1.15; font-weight: 500; color: #8A4E25">Steamed Rice &amp; Sweet Potato</div>
+</div>
+</div>
+
+<svg width="552" height="12" viewBox="0 0 552 12" aria-hidden="true" style="display: block"><path d="M2 6 C 60 11 120 1 184 6 S 300 11 368 6 S 490 1 550 7" fill="none" stroke="#C9A77F" stroke-width="2.4" stroke-dasharray="1 9" stroke-linecap="round"></path></svg>
+
+<div style="display: flex; gap: 18px; align-items: center; padding: 12px 0">
+<svg width="120" height="96" viewBox="0 0 120 96" role="img" aria-label="一盘炒菠菜" style="flex: none">
+<g filter="url(#oil)">
+<ellipse cx="60" cy="64" rx="56" ry="24" fill="#FBF7EE" stroke="#4A2F1E" stroke-width="2.4"></ellipse>
+<ellipse cx="60" cy="64" rx="43" ry="16" fill="none" stroke="#D9CBB5" stroke-width="2"></ellipse>
+<path d="M40 46 C 44 34 60 30 66 40 C 58 48 48 50 40 46 Z" fill="#7DB35E" stroke="#2F5A28" stroke-width="1.6" stroke-linejoin="round"></path>
+<path d="M26 62 C 30 44 52 40 60 52 C 54 64 36 68 26 62 Z" fill="#4E8A3E" stroke="#2F5A28" stroke-width="1.6" stroke-linejoin="round"></path>
+<path d="M48 54 C 56 34 82 34 90 50 C 80 62 60 64 48 54 Z" fill="#6BA150" stroke="#2F5A28" stroke-width="1.6" stroke-linejoin="round"></path>
+<path d="M64 64 C 72 48 96 48 100 60 C 92 70 76 72 64 64 Z" fill="#3F7434" stroke="#2F5A28" stroke-width="1.6" stroke-linejoin="round"></path>
+<path d="M34 68 C 44 58 64 58 70 68 C 60 76 44 76 34 68 Z" fill="#5C9645" stroke="#2F5A28" stroke-width="1.6" stroke-linejoin="round"></path>
+<path d="M30 61 C 40 56 50 52 58 52 M52 53 C 62 46 74 42 88 49 M68 63 C 78 58 88 56 98 59 M38 68 C 48 64 58 64 68 67" stroke="#9CC77E" stroke-width="1.4" fill="none" stroke-linecap="round"></path>
+<path d="M58 66 L 76 58" stroke="#A9C98A" stroke-width="3" stroke-linecap="round"></path>
+<circle cx="46" cy="60" r="2" fill="#F7EED2"></circle>
+<circle cx="70" cy="55" r="2" fill="#F7EED2"></circle>
+<circle cx="58" cy="71" r="2" fill="#F7EED2"></circle>
+<circle cx="84" cy="62" r="2" fill="#F7EED2"></circle>
+<circle cx="52" cy="47" r="2" fill="#F7EED2"></circle>
+</g>
+</svg>
+<div style="flex: 1; min-width: 0">
+<div style="display: inline-block; padding: 3px 12px; border: 1.5px solid #4A2F1E; border-radius: 999px; background: #C5DDAE; font-size: 15px; line-height: 1.4; transform: rotate(-2deg)">蔬菜</div>
+<div style="margin-top: 6px; font-size: 34px; line-height: 1.2">炒菠菜</div>
+<div style="font-family: 'Caveat', 'Chalkboard SE', 'Bradley Hand', cursive; font-size: 24px; line-height: 1.15; font-weight: 500; color: #8A4E25">Stir-fried Spinach</div>
+</div>
+</div>
+
+<svg width="552" height="12" viewBox="0 0 552 12" aria-hidden="true" style="display: block"><path d="M2 6 C 60 1 120 11 184 6 S 300 1 368 6 S 490 11 550 5" fill="none" stroke="#C9A77F" stroke-width="2.4" stroke-dasharray="1 9" stroke-linecap="round"></path></svg>
+
+<div style="display: flex; gap: 18px; align-items: center; padding: 12px 0">
+<svg width="120" height="96" viewBox="0 0 120 96" role="img" aria-label="一锅干锅花菜" style="flex: none">
+<g filter="url(#oil)">
+<path d="M16 54 C 4 52 4 66 18 66" stroke="#3E3430" stroke-width="5" fill="none" stroke-linecap="round"></path>
+<path d="M104 54 C 116 52 116 66 102 66" stroke="#3E3430" stroke-width="5" fill="none" stroke-linecap="round"></path>
+<path d="M14 52 H106 L 101 80 C 99 87 93 90 86 90 H34 C 27 90 21 87 19 80 Z" fill="#3E3430" stroke="#2A201C" stroke-width="2.4" stroke-linejoin="round"></path>
+<path d="M26 62 C 28 72 32 80 38 84" stroke="#6E5D54" stroke-width="3" fill="none" stroke-linecap="round"></path>
+<ellipse cx="60" cy="52" rx="47" ry="9" fill="#5A4A42" stroke="#2A201C" stroke-width="2.2"></ellipse>
+<g stroke="#4A2F1E" stroke-width="1.6" fill="#F4E9C8">
+<circle cx="60" cy="32" r="11"></circle>
+<circle cx="48" cy="38" r="11"></circle>
+<circle cx="72" cy="38" r="11"></circle>
+<circle cx="34" cy="46" r="9"></circle>
+<circle cx="86" cy="46" r="9"></circle>
+<circle cx="56" cy="48" r="9"></circle>
+<circle cx="70" cy="49" r="8"></circle>
+</g>
+<circle cx="44" cy="34" r="2.6" fill="#C98A3E"></circle>
+<circle cx="66" cy="29" r="2.6" fill="#C98A3E"></circle>
+<circle cx="78" cy="42" r="2.4" fill="#C98A3E"></circle>
+<circle cx="31" cy="44" r="2.2" fill="#C98A3E"></circle>
+<circle cx="58" cy="46" r="2.2" fill="#C98A3E"></circle>
+<path d="M38 52 C 42 46 50 46 53 50" stroke="#D2452E" stroke-width="4" fill="none" stroke-linecap="round"></path>
+<path d="M76 30 C 80 26 86 27 88 31" stroke="#D2452E" stroke-width="4" fill="none" stroke-linecap="round"></path>
+<path d="M84 52 C 88 48 94 49 96 53" stroke="#D2452E" stroke-width="4" fill="none" stroke-linecap="round"></path>
+<rect x="63" y="42" width="7" height="3" rx="1.5" fill="#6BA150"></rect>
+<rect x="40" y="43" width="7" height="3" rx="1.5" transform="rotate(-20 43 44)" fill="#6BA150"></rect>
+<rect x="52" y="27" width="6" height="3" rx="1.5" transform="rotate(25 55 28)" fill="#6BA150"></rect>
+</g>
+</svg>
+<div style="flex: 1; min-width: 0">
+<div style="display: inline-block; padding: 3px 12px; border: 1.5px solid #4A2F1E; border-radius: 999px; background: #F3B9A6; font-size: 15px; line-height: 1.4; transform: rotate(-2deg)">炒菜</div>
+<div style="margin-top: 6px; font-size: 34px; line-height: 1.2">干锅花菜</div>
+<div style="font-family: 'Caveat', 'Chalkboard SE', 'Bradley Hand', cursive; font-size: 24px; line-height: 1.15; font-weight: 500; color: #8A4E25">Dry-pot Cauliflower</div>
+</div>
+</div>
+
+</div>
+
+<svg width="640" height="170" viewBox="0 0 640 170" aria-hidden="true" style="position: absolute; left: 0; bottom: 0">
+<g filter="url(#oil)">
+<path d="M-10 60 C 100 24 200 80 320 52 C 440 26 540 70 650 40 V 180 H -10 Z" fill="#B7845C"></path>
+<path d="M-10 96 C 120 70 220 110 320 96 C 430 80 540 108 650 86 V 180 H -10 Z" fill="#8B5A3C"></path>
+<path d="M-10 106 C 120 80 220 120 320 106 C 430 90 540 118 650 96" stroke="#F5EDE0" stroke-width="2" stroke-dasharray="6 6" opacity="0.6" fill="none"></path>
+</g>
+</svg>
+<div style="position: absolute; left: 0; right: 0; bottom: 20px; text-align: center; font-size: 22px; line-height: 1.3; letter-spacing: 0.1em; color: #F5EDE0">好好吃饭 · <span style="font-family: 'Caveat', 'Chalkboard SE', 'Bradley Hand', cursive; font-size: 26px; font-weight: 700; letter-spacing: 0.02em">Bon appétit</span></div>
+
+</div>
+<script>
+(function(){
+  var c=document.getElementById('card');
+  function fit(){c.style.zoom=Math.min(1,(window.innerWidth-16)/640);}
+  window.addEventListener('load',fit);window.addEventListener('resize',fit);fit();
+})();
+</script>
+</body>
+</html>
